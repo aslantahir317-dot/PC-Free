@@ -14,6 +14,21 @@ Run a complete Windows 10 environment in your browser using Docker and GitHub Co
 
 ---
 
+## 🤖 ROBO BOT desktop agent
+
+PC-Free includes an optional experimental game-agent package in [`robo-bot/`](./robo-bot/). It runs inside the Windows desktop session and sends normal visible keyboard/mouse input.
+
+1. Start the Windows desktop using the Codespaces instructions above.
+2. Install Python 3.11+ in that Windows desktop.
+3. Open `robo-bot/start.bat` and enter a private API key.
+4. Open `http://127.0.0.1:8765/docs` inside the same Windows session and authorize with the `X-API-Key` header.
+
+The agent supports demonstration recording through its API, a bounded playback loop (up to 100 actions), and a stop endpoint. It is an early 8x8 visual-hash imitation prototype, not a human-like player, and it has not been tested with Roblox. It records only keyboard actions sent through its API. PC-Free still requires an active Codespace; this integration does not create or keep a cloud PC running automatically. Never share account passwords, cookies, or session tokens.
+
+See [ROBO BOT setup and endpoints](./robo-bot/README.md).
+
+---
+
 ## What is PC-Free?
 
 PC-Free is an open-source project that lets you run Windows 10 directly in your web browser using GitHub Codespaces and Docker. No local installation, no powerful hardware required, completely free.
